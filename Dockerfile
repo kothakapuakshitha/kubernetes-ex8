@@ -6,6 +6,6 @@ COPY Helloworld.java .
 
 RUN javac Helloworld.java
 
-CMD["java" , "Helloworld"]
+CMD ["java" , "Helloworld"]
 
 
