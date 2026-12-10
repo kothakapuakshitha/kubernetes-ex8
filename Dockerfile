@@ -2,7 +2,7 @@ FROM eclipse-temurin:11-jdk
   
 WORKDIR  /app 
 
-COPY Helloworld.java/Helloworld.java
+COPY Helloworld.java .
 
 RUN javac Helloworld.java
 
